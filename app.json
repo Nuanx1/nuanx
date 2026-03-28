@@ -1,0 +1,26 @@
+﻿{
+  "expo": {
+    "name": "Nuanx",
+    "slug": "nuanx",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "nuanx",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#080808",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nuanx.app",
+      "associatedDomains": ["applinks:nuanx.app"]
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#080808" },
+      "package": "com.nuanx.app"
+    },
+    "web": { "bundler": "metro", "output": "static" },
+    "plugins": ["expo-router", "expo-font"],
+    "experiments": { "typedRoutes": true }
+  }
+}
